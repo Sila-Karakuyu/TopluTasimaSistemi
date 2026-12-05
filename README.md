@@ -1,5 +1,5 @@
 # TopluTasimaSistemi
-İlk C# projem. C# Windows Forms ile geliştirilen toplu taşıma sistemi. Class yapısındaki Interface'i anlamak için yaptığım proje.
+C# Windows Forms ile geliştirilen toplu taşıma sistemi. Class yapısındaki Interface'i anlamak için yaptığım proje.
 
 NESNE YÖNELİMLİ PROGRAMLAMA DERSİNDE HOCAMIN VERDİĞİ SORU
 
